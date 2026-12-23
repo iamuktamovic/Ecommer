@@ -85,3 +85,24 @@ p{
     margin: auto;
     margin-top: 10px;
 }
+
+@media (max-width:600px) {
+
+    .search{
+        display: grid;
+        margin: auto;
+        margin-top: 20px;
+    }
+    .search>input{
+        width: 90vw;
+        margin: auto;
+    }
+    .carts{
+        display: grid;
+        grid-template-columns: 1fr ;
+    }
+    .auth>button,
+    .savat{
+        width: 90vw;
+    }
+}
