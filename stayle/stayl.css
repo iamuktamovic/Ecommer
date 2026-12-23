@@ -94,7 +94,7 @@ p{
         margin-top: 20px;
     }
     .search>input{
-        width: 90vw;
+        width: 60vw;
         margin: auto;
     }
     .carts{
@@ -103,6 +103,6 @@ p{
     }
     .auth>button,
     .savat{
-        width: 90vw;
+        width: 60vw;
     }
 }
