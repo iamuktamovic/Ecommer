@@ -1,7 +1,7 @@
 *{
     margin: 0;
     padding: 0;
-    background-color: aliceblue;
+    background-color: rgb(207 207 207 / 48%);
 }
 .search{
     display: flex;
@@ -60,7 +60,7 @@ background-color: transparent;
 .cart{
     border-radius: 30px;
     padding: 20px;
-    background:rgb(207 207 207 / 48%);
+    background:white;
     width: 300px;
     display: grid;
     align-items: center;
