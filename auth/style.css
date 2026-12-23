@@ -1,0 +1,48 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+.window{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(177, 194, 231);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.page{
+    display: grid;
+    padding: 20px;
+    background-color: white;
+border-radius: 15px;
+    gap: 20px;
+    box-shadow: -3px 1px 10px rgba(11, 169, 231, 0.5);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+font-size: 30px;
+}
+input{
+    padding: 10px;
+    width: 260px;
+    border-radius: 15px;
+    border: 0.5px solid black;
+}
+.submit{
+    padding: 10px;
+    width: 285px;
+    border: none;
+    background-color: rgba(29, 150, 206, 0.699);
+    border-radius: 15px;
+    color: white;
+    transition: 0.5s;
+    font-size: 15px;
+    font-weight: 600;
+}
+.submit:hover{
+    border: 1px solid rgba(29, 150, 206, 0.699);
+    background-color: transparent;
+    transition: 0.5s;
+    color: rgba(29, 150, 206, 0.699);
+}

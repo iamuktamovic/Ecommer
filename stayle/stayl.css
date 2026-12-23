@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: aliceblue;
+}
+.search{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px;
+
+}
+.search-input{
+    width: 70%;
+
+border-radius: 68px;
+background: rgba(255, 255, 255, 0.05);
+backdrop-filter: blur(0.5px) url(#lg-filter) blur(1px) saturate(1.5) brightness(1.1);
+-webkit-backdrop-filter: blur(8px) saturate(1.8) brightness(1.15) contrast(1.05);
+box-shadow:
+  inset 0 0 0 1px rgba(255, 255, 255, 0.15),
+  inset 1.5px 1.5px 0 rgba(255, 255, 255, 0.5),
+  inset 0 0 12px rgba(255, 255, 255, 0.2),
+  0 8px 32px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  color: black;
+  border: solid 0.4px black;
+}
+.savat,
+.auth>button{
+    background-color: rgb(60, 153, 182);
+    padding: 10px;
+    width: 100px;
+    border-radius: 30px;
+    border: none;
+}
+.hiden{
+    display: none;
+}
+a{
+    text-decoration: none;
+    color: rgb(253, 250, 250);
+    background-color: transparent;
+
+
+}
+.carts{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    margin: 50px;
+    justify-content: space-between;
+    gap: 30px;
+}
+.card-img-top{
+    width: 150px;
+    margin: auto;
+background-color: transparent;    
+}
+.cart{
+    border-radius: 30px;
+    padding: 20px;
+    background: rgba(107, 105, 105, 0.473);
+    width: 300px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    
+}
+.card-title{
+    font-size: 20px;
+background-color: transparent;
+}
+p{
+    background-color: transparent;
+}
+
+.cart-button{
+    background-color: rgb(9, 83, 83);
+    border: none;
+    width: 100%;
+    padding: 10px;
+    border-radius: 30px;
+    margin: auto;
+    margin-top: 10px;
+}
